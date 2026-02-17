@@ -1,5 +1,5 @@
-import { test, expect } from '../src/fixtures/test';
-import { readPokemonData } from '../src/data/pokemonData';
+import { test, expect } from '../../src/fixtures/test';
+import { readPokemonData } from '../../src/data/pokemonData';
 
 test.describe('Debug: Excel Reading', () => {
   test('should read and log first row from Excel file', async ({}) => {
