@@ -1,0 +1,27 @@
+# Playwright
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# Local environment variables
+.env
+.env.*
+
+# Downloaded images
+images/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript build (por si algún evaluador compila)
+dist/
+coverage/

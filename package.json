@@ -1,0 +1,29 @@
+{
+  "name": "monnetchallenge",
+  "version": "1.0.0",
+  "description": "Monnet QA Challenge - Playwright + TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:web": "playwright test tests/web",
+    "test:debug": "playwright test tests/debug.excel.spec.ts",
+    "ci": "playwright test --reporter=list",
+    "report": "playwright show-report",
+    "pw:install": "playwright install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3",
+    "cross-env": "^10.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "dotenv": "^17.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "dependencies": {}
+}
